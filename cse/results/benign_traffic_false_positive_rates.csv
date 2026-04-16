@@ -1,0 +1,4 @@
+Model,Benign_False_Positive_Rate
+Logistic Regression,0.03273940886318055
+Random Forest,0.05733268288150162
+Neural Network,0.03676601544048753

@@ -1,0 +1,12 @@
+split,source_file,attack_cat,samples
+test,Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,Benign,129141
+test,Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,Infilteration,17000
+train,Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,Benign,94826
+train,Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Benign,133917
+train,Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,Benign,1220712
+train,Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,Benign,38878
+train,Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,Infilteration,12262
+train,Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,Benign,155851
+train,Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Benign,132469
+train,Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,Benign,92119
+train,Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,Benign,4

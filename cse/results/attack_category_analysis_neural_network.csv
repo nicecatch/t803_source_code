@@ -1,0 +1,3 @@
+Model,Attack_Category,Samples,Predicted_Malicious,Predicted_Benign,Operational_Metric,Rate
+Neural Network,Benign,129141,4748,124393,False Positive Rate,0.03676601544048753
+Neural Network,Infilteration,17000,613,16387,Detection Rate,0.03605882352941177

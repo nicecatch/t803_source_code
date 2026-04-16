@@ -1,0 +1,3 @@
+Model,Attack_Category,Samples,Predicted_Malicious,Predicted_Benign,Operational_Metric,Rate
+Random Forest,Benign,129141,7404,121737,False Positive Rate,0.05733268288150162
+Random Forest,Infilteration,17000,2807,14193,Detection Rate,0.16511764705882354

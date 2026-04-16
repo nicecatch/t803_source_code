@@ -1,0 +1,3 @@
+Model,Attack_Category,Samples,Predicted_Malicious,Predicted_Benign,Operational_Metric,Rate
+Logistic Regression,Benign,129141,4228,124913,False Positive Rate,0.03273940886318055
+Logistic Regression,Infilteration,17000,546,16454,Detection Rate,0.03211764705882353

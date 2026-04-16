@@ -1,0 +1,5 @@
+data/raw
+data/cse
+.venv/
+**/**/*.pyc
+.cache/
